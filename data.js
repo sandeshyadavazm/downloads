@@ -14,7 +14,7 @@ window.SITE_DATA = {
   "files": [
     {
       "id": "wallpaper-1",
-      "title": "HD Wallpaper Pack",
+      "title": "Live Wallpaper Pack",
       "description": "Wallpapers from our latest video.",
       "category": "Wallpapers",
       "format": "Folder",
