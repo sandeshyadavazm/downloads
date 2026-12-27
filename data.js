@@ -4,12 +4,12 @@
 //   "key" - private file stored in the Cloudflare Worker (protected).
 window.SITE_DATA = {
   "channel": {
-    "name": "Your Channel Name",
+    "name": "Technical Sandy",
     "description": "Clear lessons, revision notes and exam practice. Download the material that goes with each video.",
     "logo": "assets/logo.svg",
-    "url": "https://www.youtube.com/@YourHandle"
+    "url": "https://youtube.com/@mr.yaduvanshi____?si=IobQ3gH5wEf2duUu"
   },
-  "announcement": "New: sample notes are now available.",
+  "announcement": "New material download",
   "categories": ["Notes", "Question Papers", "Guides"],
   "files": [
     {
