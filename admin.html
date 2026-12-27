@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html">← Back to site</a><button id="themeToggle" class="icon-btn" type="button" aria-label="Switch theme">◐</button></header>
+  <main class="container narrow">
+    <h1>Admin dashboard</h1>
+    <p class="muted">Edits here stay in this browser until you export <code>data.js</code> and upload it to the <code>js</code> folder on GitHub.</p>
+
+    <section class="panel form-grid">
+      <h2>Channel and announcement</h2>
+      <label>Channel name <input id="cName"></label>
+      <label>Description <textarea id="cDesc" rows="3"></textarea></label>
+      <label>Channel URL <input id="cUrl" type="url"></label>
+      <label>Logo path or URL <input id="cLogo"></label>
+      <label>Announcement (blank hides it) <input id="cNews"></label>
+      <label>Categories (comma separated) <input id="cCats"></label>
+    </section>
+
+    <section class="panel">
+      <h2>Files</h2>
+      <div id="fileList"></div>
+      <form id="fileForm" class="form-grid">
+        <h3 id="formTitle">Add a file</h3>
+        <label>ID (unique, no spaces) <input name="id" required pattern="[A-Za-z0-9_\-]+"></label>
+        <label>Title <input name="title" required></label>
+        <label>Description <textarea name="description" rows="2" required></textarea></label>
+        <label>Category <select name="category"></select></label>
+        <label>Format <input name="format" placeholder="PDF" required></label>
+        <label>Size <input name="size" placeholder="2.4 MB" required></label>
+        <label>Thumbnail path or URL <input name="thumbnail" value="assets/thumb-notes.svg" required></label>
+        <label>Public URL (open download) <input name="url" placeholder="downloads/file.pdf"></label>
+        <label>OR private key (protected) <input name="key" placeholder="physics-ch1.pdf"></label>
+        <button class="btn dark">Save file</button>
+      </form>
+    </section>
+
+    <section class="panel form-grid">
+      <h2>Publish</h2>
+      <button id="export" type="button" class="btn primary">Export data.js</button>
+      <button id="reset" type="button" class="btn ghost">Discard draft</button>
+      <p id="msg" class="status" role="status"></p>
+    </section>
+
+    <section class="panel form-grid">
+      <h2>Upload a private file (needs the Worker)</h2>
+      <p class="muted">The admin key is checked by the server and is not saved in this browser. Max 25 MB.</p>
+      <label>Admin key <input id="adminKey" type="password" autocomplete="off"></label>
+      <label>File <input id="upFile" type="file"></label>
+      <label>Storage key <input id="upKey" placeholder="physics-ch1.pdf"></label>
+      <button id="upload" type="button" class="btn dark">Upload</button>
+      <button id="remove" type="button" class="btn ghost">Delete this key from storage</button>
+      <p id="upMsg" class="status" role="status"></p>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

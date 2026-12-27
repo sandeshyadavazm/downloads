@@ -21,7 +21,8 @@
 
   function safeUrl(value) {
     try {
-      const u = new URL(value, location.href);
+      // Files are uploaded without folders, so drop old folder names from local paths.
+      const u = new URL(String(value).replace(/^(assets|downloads)\//, ''), location.href);
       return (u.protocol === 'https:' || u.origin === location.origin) ? u.href : '#';
     } catch (e) { return '#'; }
   }
