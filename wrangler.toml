@@ -1,0 +1,16 @@
+# Only needed if you deploy with the command line instead of the Cloudflare dashboard.
+name = "study-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://YOURNAME.github.io"
+GOOGLE_CLIENT_ID = "YOUR_CLIENT_ID.apps.googleusercontent.com"
+CHANNEL_ID = "UCxxxxxxxxxxxxxxxxxxxxxx"
+REQUIRE_SUBSCRIPTION = "false"
+
+[[kv_namespaces]]
+binding = "FILES"
+id = "YOUR_KV_NAMESPACE_ID"
+
+# Add secrets with:  wrangler secret put SIGNING_SECRET   and   wrangler secret put ADMIN_KEY
