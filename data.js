@@ -20,7 +20,7 @@ window.SITE_DATA = {
       "format": "PDF",
       "size": "1 KB",
       "thumbnail": "assets/thumb-notes.svg",
-      "url": "downloads/sample-notes.pdf"
+      "url": "https://drive.google.com/drive/folders/1pzOTC2vfzOjgOOmUGwybqoVWvuOwPCxn"
     },
     {
       "id": "sample-paper",
