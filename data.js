@@ -24,11 +24,11 @@ window.SITE_DATA = {
     },
     {
       "id": "app-1",
-      "title": "App Name",
+      "title": "Green Line Prank App",
       "description": "App shown in our video.",
       "category": "Apps",
-      "format": "Folder",
-      "size": "Google Drive",
+      "format": "Apk",
+      "size": "34MB",
       "thumbnail": "thumb-app.svg",
       "url": "https://play.google.com/store/apps/details?id=com.crack.screen.prank.bfun"
     },
