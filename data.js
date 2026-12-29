@@ -30,7 +30,7 @@ window.SITE_DATA = {
       "format": "Folder",
       "size": "Google Drive",
       "thumbnail": "thumb-app.svg",
-      "url": "https://drive.google.com/drive/folders/1pzOTC2vfzOjgOOmUGwybqoVWvuOwPCxn"
+      "url": "https://play.google.com/store/apps/details?id=com.crack.screen.prank.bfun"
     },
     {
       "id": "png-1",
