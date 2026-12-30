@@ -30,7 +30,7 @@ window.SITE_DATA = {
       "format": "Apk",
       "size": "34MB",
       "thumbnail": "thumb-app.svg",
-      "url": "https://play.google.com/store/apps/details?id=com.crack.screen.prank.bfun"
+      "url": "glass effect.apk"
     },
     {
       "id": "png-1",
