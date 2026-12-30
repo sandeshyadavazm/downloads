@@ -30,7 +30,7 @@ window.SITE_DATA = {
       "format": "Apk",
       "size": "34MB",
       "thumbnail": "thumb-app.svg",
-      "url": "glass effect.apk"
+      "url": "TechiBeeTweaks-v2.10.apk"
     },
     {
       "id": "png-1",
