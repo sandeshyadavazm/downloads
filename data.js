@@ -24,7 +24,7 @@ window.SITE_DATA = {
     },
     {
       "id": "app-1",
-      "title": "Green Line Prank App",
+      "title": "Techibee tweaks app",
       "description": "App shown in our video.",
       "category": "Apps",
       "format": "Apk",
